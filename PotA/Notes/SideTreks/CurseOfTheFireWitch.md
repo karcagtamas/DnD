@@ -22,7 +22,7 @@
 - **Wiggan** and **Betram** have constructed an elaborate ruse
   - They unearthed a nerby **Uthgardt barrow mound** and set it aflame
   - The plan was risky, they knew that the **Uthgardt** barbarians have no tolerance for those who desecrate their burial mounds
-- **Bertram** branded teh **Nettlebee** livestock with the fire symbol
+- **Bertram** branded the **Nettlebee** livestock with the fire symbol
   - **Wiggam** claims the mark to be that of a "fire witch"
   - They keeping theirt relatives ignorant and scared
 - As the characters adventure in the **Sumber Hills**, rumor reaches them of a fire witch dwelling in an **Uthgardt** barrow and terrorizing the **Nettlebees**
@@ -217,8 +217,8 @@ If they accompany the characters openly, **Wiggan** and **Bertram** cower at the
 - If **Wiggan** and **Bertram** are slayed, **Javor** reminds the characters to their promise (in they made one) in exchange for the **Nettlebees** lifes
 - If **Javor** is slained
   - He reappears after 24 hours (into the temple too)
-  - The Uthgardt will raids teh **Nettlebees** (probably drive them away from the ranch)
-- **Wiggan** and **Bertram** kno the location of the **Temple of Black Earth**
+  - The Uthgardt will raids the **Nettlebees** (probably drive them away from the ranch)
+- **Wiggan** and **Bertram** know the location of the **Temple of Black Earth**
   - Pass phrase to enter: "I serve the Black Earth"
   - They know of the prophet, neither of the met **Marlos Urnrayle**
   - Their main contact is **Hellenrae** in the **Sacred Stone Monastery**, and lesser: **Miraj Vizann** the `mud sorcerer` in the **Temple of the Black Earth**
@@ -228,8 +228,7 @@ If they accompany the characters openly, **Wiggan** and **Bertram** cower at the
   - If the characters failed to uncover the truth, **Watson** will later
 - The **Nettlebee** family is horrified and schocked
   - Because of the supernatural barbarian attack
-  - Because of the truth
-  - **Jayne** takes over as matriarch of the clan
+  - Because of the truth  **Jayne** takes over as matriarch of the clan
   - They expand by inviting relatives, and hiring tough ranch hands
 
 ### Treasure
@@ -247,7 +246,7 @@ If they accompany the characters openly, **Wiggan** and **Bertram** cower at the
   - **Javor** has 4 animal figurines size of human fist
     - bear carves of lapis lazuli, a tiger carved of red obsidian and an elk carved of banded agate (150gp each), `figurine of wondrous power` (silver raven)
 - Family has: 775cp, 2512sp, 1553gp and 196pp
-  - Also 9 rose quartz crystal (50gp), old worn `bag of holding`
+  - Also 9 rose quartz crystal (50gp each), old worn `bag of holding`
 - Restoring the Barrow:
   - To restore the barrow, need to leave **Javor**'s items there
   - If the characters place the sword, raven and helmet with the bones and palce each figurine on its matching alter, each charm can be used twice before vanishing
@@ -256,7 +255,7 @@ If they accompany the characters openly, **Wiggan** and **Bertram** cower at the
   - If the characters fails: **Uthgardt** knows about it, maybe **Javor** tries to remind them
 - **Watson**'s visit
   - If the **Neetlebees** feel they owe the characters, after a month or so, **Watson** meet them in a nearby town
-    - He gives an iron band of a fire symbol (found on the fiedls)
+    - He gives an iron band of a fire symbol (found on the fields)
     - He shares any information about **Wiggan** or **Bertram** and a earth cult if they dont know
     - He gives the `bag of holding` (each **Neetlebe** helped restorate and decorate it)
       - It contains some homemade supplies and a letter from **Jayne** (thanks)
