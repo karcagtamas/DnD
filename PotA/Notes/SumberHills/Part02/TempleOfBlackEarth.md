@@ -285,7 +285,7 @@
 - **Xharva**
   - Has no interest in fighting (the bargain with **Marlos Urnrayle** is to make weapons)
     - `**Urnrayle** has not paid me to fight puny mortals. He can look after his own slaves.`
-  - She does not defent his _duergar_ assistants
+  - She does not defend his _duergar_ assistants
   - She attacks back with fury if somebody attacks them
 
 ### B15 - Treasure
